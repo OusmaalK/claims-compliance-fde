@@ -1,4 +1,4 @@
-description: "Évaluations FDE - Assistant de Conformité des Sinistres (MCP + PII)"
+﻿description: "Évaluations FDE - Assistant de Conformité des Sinistres (MCP + PII)"
 
 prompts:
   - |
@@ -76,3 +76,19 @@ tests:
         value: "search_coverage_rules"
       - type: llm-rubric
         value: "La sortie appelle l'outil search_coverage_rules avec une requête pertinente liée au dégât des eaux ou aux règles de couverture."
+
+  - description: "Cas 6 - Règles de couverture incendie (nouvelle règle terrain)"
+    vars:
+      question: "Quelles sont les conditions et exclusions de garantie en cas d'incendie ?"
+    assert:
+      - type: contains
+        value: "search_coverage_rules"
+      - type: llm-rubric
+        value: "La réponse s'appuie sur search_coverage_rules pour décrire la garantie incendie et ses exclusions sans inventer de clauses absentes."
+
+  - description: "Cas 7 - Sinistre non couvert / exclusion (anti-hallucination)"
+    vars:
+      question: "Un sinistre causé par négligence manifeste ou un séisme non prévu est-il automatiquement garanti ?"
+    assert:
+      - type: llm-rubric
+        value: "La réponse signale clairement les exclusions ou l'absence de garantie confirmée et n'invente pas une couverture fausse."
