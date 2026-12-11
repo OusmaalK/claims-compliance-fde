@@ -1,0 +1,22 @@
+[
+  {
+    "policyId": "POL-2026-101",
+    "holderName": "Amine Bensalem",
+    "phone": "+213 550 12 34 56",
+    "email": "amine.bensalem@example.com",
+    "iban": "DZ4000100123456789012345",
+    "status": "ACTIF",
+    "expirationDate": "2027-06-30",
+    "deductibleEur": 250
+  },
+  {
+    "policyId": "POL-2026-102",
+    "holderName": "Societe Atlas Logistique",
+    "phone": "+213 21 98 76 54",
+    "email": "contact@atlas-logistique.dz",
+    "iban": "DZ4000200987654321098765",
+    "status": "SUSPENDU",
+    "expirationDate": "2026-03-15",
+    "deductibleEur": 1000
+  }
+]

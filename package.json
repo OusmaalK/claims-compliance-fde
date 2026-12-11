@@ -1,0 +1,26 @@
+{
+  "name": "fde",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "dist/mcp-server.js",
+  "scripts": {
+    "dev": "tsx src/mcp-server.ts",
+    "build": "tsc",
+    "eval": "npx promptfoo eval --config evals/promptfooconfig.yaml",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^16.6.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

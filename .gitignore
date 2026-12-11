@@ -1,0 +1,21 @@
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Dépendances et artefacts de build
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Caches et sorties d'évaluation / outils locaux
+.promptfoo/
+promptfoo-results*
+*.log
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
